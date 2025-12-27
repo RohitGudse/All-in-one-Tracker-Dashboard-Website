@@ -1,0 +1,141 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+       font-family: 'Poppins', sans-serif
+   }
+
+   body {
+       min-height: 100vh;
+       background: linear-gradient(135deg, #667eea, #764ba2);
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       color: #333
+   }
+
+   .dashboard {
+       width: 95%;
+       max-width: 1200px;
+       background: #fff;
+       border-radius: 20px;
+       padding: 25px;
+       box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+       animation: fadeUp 1s ease
+   }
+
+   @keyframes fadeUp {
+       from {
+           opacity: 0;
+           transform: translateY(30px)
+       }
+
+       to {
+           opacity: 1;
+           transform: translateY(0)
+       }
+   }
+
+   header {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       margin-bottom: 25px
+   }
+
+   header h1 {
+       font-size: 28px
+   }
+
+   header span {
+       color: #667eea
+   }
+
+   .cards {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+       gap: 20px
+   }
+
+   .card {
+       background: linear-gradient(135deg, #fdfbfb, #ebedee);
+       padding: 20px;
+       border-radius: 15px;
+       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+       transition: 0.3s
+   }
+
+   .card:hover {
+       transform: translateY(-8px)
+   }
+
+   .card h3 {
+       margin-bottom: 10px
+   }
+
+   .card p {
+       font-size: 22px;
+       font-weight: 600;
+       color: #667eea
+   }
+
+   .section {
+       margin-top: 30px
+   }
+
+   .section h2 {
+       margin-bottom: 15px
+   }
+
+   .tracker-list {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+       gap: 20px
+   }
+
+   .tracker {
+       background: #f9f9f9;
+       border-radius: 15px;
+       padding: 20px;
+       box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+       transition: 0.3s
+   }
+
+   .tracker:hover {
+       transform: scale(1.03)
+   }
+
+   .tracker h4 {
+       margin-bottom: 8px
+   }
+
+   .progress {
+       width: 100%;
+       height: 10px;
+       background: #ddd;
+       border-radius: 10px;
+       overflow: hidden;
+       margin-top: 10px
+   }
+
+   .progress span {
+       display: block;
+       height: 100%;
+       background: linear-gradient(135deg, #667eea, #764ba2);
+       animation: load 1.2s ease
+   }
+
+   @keyframes load {
+       from {
+           width: 0
+       }
+
+       to {}
+   }
+
+   footer {
+       text-align: center;
+       margin-top: 25px;
+       font-size: 14px;
+       color: #777
+   }
